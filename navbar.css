@@ -1,0 +1,18 @@
+*{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-bar ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    background-color: brown;
+    padding: 10px;
+    justify-content: center;
+}
+
+.nav-bar ul li a{
+    color: white;
+    letter-spacing: 2px;
+}
